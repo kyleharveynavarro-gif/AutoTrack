@@ -22,3 +22,8 @@ lerna-debug.log*
 # temp directory
 .temp
 .tmp
+
+# md files
+*DE.md
+autotractreq.txt
+*GENTS.md
